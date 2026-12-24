@@ -3,7 +3,7 @@ pipeline {
 agent any
 
 stages {
-stsge('Build') {
+stage('Build') {
 steps {
 echo 'building application'
 }
